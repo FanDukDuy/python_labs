@@ -1,6 +1,6 @@
 ### Лабораторная работа 7
 
-#### Задание 1
+#### search.py
 
 ```python
 def linear_search(nums, x):
@@ -48,7 +48,7 @@ def two_sum_fast(nums, target):
 ```
 
 
-#### Задание 2
+#### sorting.py
 
 ```python
 def bubble_sort(nums):
@@ -94,7 +94,7 @@ def selection_sort(nums):
 
 
 
-#### Задание 3
+#### check.py
 
 ```python
 import random
@@ -160,7 +160,7 @@ if __name__ == "__main__":
 ```
 
 
-#### Задание 4
+#### bench.py
 
 ```python
 import os
@@ -229,3 +229,7 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+
+![](../../images/lab07/01.png)
+![](../../images/lab07/02.png)
+![](../../images/lab07/03.png)
