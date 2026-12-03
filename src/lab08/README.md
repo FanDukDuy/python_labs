@@ -1,6 +1,6 @@
 ### Лабораторная работа 8
 
-#### Задание src/lab08/models.py
+#### src/lab08/models.py
 
 ```python
 from datetime import date
